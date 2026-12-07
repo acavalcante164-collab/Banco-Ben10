@@ -1,0 +1,21 @@
+Quero que tenha as issues, milestone e labels no git para acompanhar o progresso com redme e um repositório público
+
+banco de dados  , java, css e HTML
+
+possível integração gratuita na web
+
+página web
+
+divida em ben10 clássico criança e ben10 ultimate alien
+
+quero adicionar novos heróis com suas respectivas habilidades e sua imagem
+
+nome do herói 
+
+no inicio da página da página mostrar as opções interativas entre escolher o personagem ben10 clássico ou ben10 ultimate alien em um site resposivel múltiplo dispositivo  e suportando vários tamanhos de tela
+
+quero uma opção de tema também onde possa escolher tema claro ou escuro 
+
+no começo quero poucos personagem no máximo 5 em cada categoria mas quero uma opção de colocar mais conforme minhas pesquisas
+
+depois da escolha de qual versão do bem 10 eu quero mostre a lista de todos os personagens e clicando nos personagens eu saiba todos os atributos  

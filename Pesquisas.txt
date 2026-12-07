@@ -1,0 +1,13 @@
+Quero que tenha as issues, milestone e labels no git para acompanhar o progresso com redme e um repositório público
+
+banco de dados , java, css e HTML
+
+possível integração gratuita na web
+
+página web
+
+divida em ben10 clássico criança e ben10 
+
+quero adicionar novos heróis com suas respectivas habilidades e sua imagem
+
+nome do herói 

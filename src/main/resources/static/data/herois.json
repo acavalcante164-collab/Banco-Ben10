@@ -7,7 +7,7 @@
     "planeta": "Pyros",
     "primeiraAparicao": "T1E1 - E Então Eram 10",
     "cor": "#ff6a00",
-    "imagem": "img/herois/chama.svg",
+    "imagem": "img/herois/chama.png",
     "descricao": "Um alienígena feito de magma e rochas incandescentes. Foi a primeira transformação do Ben com o Omnitrix e é um dos seus favoritos para combates diretos.",
     "atributos": { "forca": 55, "velocidade": 50, "resistencia": 70, "inteligencia": 40, "agilidade": 55, "energia": 90 },
     "habilidades": [
