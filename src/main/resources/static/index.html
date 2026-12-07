@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Banco de dados dos alienígenas do Ben 10 Clássico e Ben 10: Ultimate Alien">
+    <meta name="theme-color" content="#0c1410">
+    <title>Banco Ben 10 · Omnitrix Database</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        // Aplica o tema salvo antes de desenhar a página (evita "piscar")
+        (function () {
+            var t = localStorage.getItem('ben10-tema');
+            if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'claro' : 'escuro';
+            document.documentElement.dataset.tema = t;
+        })();
+    </script>
+    <script src="js/config.js"></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+    <a class="logo" href="#/" aria-label="Início">
+        <span class="logo-simbolo" aria-hidden="true"></span>
+        <span class="logo-texto">BANCO <strong>BEN 10</strong></span>
+    </a>
+    <nav class="topo-acoes" aria-label="Ações">
+        <a class="btn-nav" href="#/classico" data-nav="classico">Clássico</a>
+        <a class="btn-nav" href="#/ultimate" data-nav="ultimate">Ultimate</a>
+        <button class="btn-icone" id="btn-tema" type="button" aria-label="Alternar tema claro/escuro" title="Tema claro/escuro">
+            <svg class="ico-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+            <svg class="ico-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+    </nav>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+    <!-- ============ TELA INICIAL: escolha da versão ============ -->
+    <section class="tela" id="tela-inicio" aria-labelledby="titulo-inicio">
+        <div class="inicio-cabecalho">
+            <p class="sobretitulo">Omnitrix Database</p>
+            <h1 id="titulo-inicio">Escolha a sua versão do <span>Ben 10</span></h1>
+            <p class="subtitulo">Toque em uma das opções para ver todos os alienígenas e seus atributos.</p>
+        </div>
+
+        <div class="escolhas">
+            <a class="escolha escolha-classico" href="#/classico" aria-label="Ben 10 Clássico">
+                <div class="escolha-relogio" aria-hidden="true"><span></span></div>
+                <div class="escolha-info">
+                    <span class="escolha-tag">Omnitrix · 2005</span>
+                    <h2>Ben 10 Clássico</h2>
+                    <p>O Ben criança de 10 anos e os primeiros alienígenas do Omnitrix.</p>
+                    <span class="escolha-contagem" data-contagem="CLASSICO">— heróis</span>
+                </div>
+                <span class="escolha-seta" aria-hidden="true">→</span>
+            </a>
+
+            <a class="escolha escolha-ultimate" href="#/ultimate" aria-label="Ben 10 Ultimate Alien">
+                <div class="escolha-relogio" aria-hidden="true"><span></span></div>
+                <div class="escolha-info">
+                    <span class="escolha-tag">Ultimatrix · 2010</span>
+                    <h2>Ben 10: Ultimate Alien</h2>
+                    <p>O Ben adolescente e as formas Supremas evoluídas pelo Ultimatrix.</p>
+                    <span class="escolha-contagem" data-contagem="ULTIMATE">— heróis</span>
+                </div>
+                <span class="escolha-seta" aria-hidden="true">→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ============ LISTA DE HERÓIS ============ -->
+    <section class="tela" id="tela-lista" hidden aria-labelledby="titulo-lista">
+        <div class="lista-cabecalho">
+            <div>
+                <a class="voltar" href="#/">← Trocar versão</a>
+                <h1 id="titulo-lista">Heróis</h1>
+                <p class="subtitulo" id="lista-descricao"></p>
+            </div>
+            <div class="lista-ferramentas">
+                <label class="busca">
+                    <span class="sr-only">Buscar herói</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                    <input type="search" id="busca" placeholder="Buscar por nome, espécie ou habilidade..." autocomplete="off">
+                </label>
+                <button class="btn btn-primario" id="btn-novo" type="button">
+                    <span aria-hidden="true">＋</span> Adicionar herói
+                </button>
+            </div>
+        </div>
+
+        <p class="aviso-modo" id="aviso-modo" hidden></p>
+        <ul class="grade" id="grade" aria-live="polite"></ul>
+        <p class="vazio" id="vazio" hidden>Nenhum herói encontrado.</p>
+    </section>
+</main>
+
+<footer class="rodape">
+    <p>Projeto de fã sem fins lucrativos · Ben 10 © Cartoon Network. <a href="https://github.com/acavalcante164-collab/Banco-Ben10" target="_blank" rel="noopener">Código no GitHub</a></p>
+</footer>
+
+<!-- ============ DETALHES DO HERÓI ============ -->
+<dialog class="modal modal-detalhe" id="modal-detalhe" aria-labelledby="det-nome">
+    <button class="modal-fechar" type="button" data-fechar aria-label="Fechar">✕</button>
+    <div class="detalhe" id="detalhe"></div>
+</dialog>
+
+<!-- ============ FORMULÁRIO NOVO / EDITAR HERÓI ============ -->
+<dialog class="modal modal-form" id="modal-form" aria-labelledby="form-titulo">
+    <button class="modal-fechar" type="button" data-fechar aria-label="Fechar">✕</button>
+    <form id="form-heroi" novalidate>
+        <h2 id="form-titulo">Adicionar herói</h2>
+        <input type="hidden" name="heroiId">
+
+        <div class="form-grade">
+            <label>Nome do herói *
+                <input name="nome" required maxlength="80" placeholder="Ex.: Chama">
+            </label>
+            <label>Versão *
+                <select name="serie" required>
+                    <option value="CLASSICO">Ben 10 Clássico</option>
+                    <option value="ULTIMATE">Ben 10: Ultimate Alien</option>
+                </select>
+            </label>
+            <label>Espécie
+                <input name="especie" maxlength="80" placeholder="Ex.: Pyronite">
+            </label>
+            <label>Planeta de origem
+                <input name="planeta" maxlength="80" placeholder="Ex.: Pyros">
+            </label>
+            <label>Primeira aparição
+                <input name="primeiraAparicao" maxlength="120" placeholder="Ex.: T1E1 - E Então Eram 10">
+            </label>
+            <label>Cor de destaque
+                <input name="cor" type="color" value="#4cd137">
+            </label>
+            <label class="largo">Descrição
+                <textarea name="descricao" rows="3" maxlength="2000" placeholder="Quem é o herói, como age, curiosidades..."></textarea>
+            </label>
+        </div>
+
+        <fieldset class="form-imagem">
+            <legend>Imagem</legend>
+            <div class="imagem-linha">
+                <img id="form-preview" alt="Pré-visualização" src="img/herois/padrao.svg">
+                <div class="imagem-campos">
+                    <label>Enviar arquivo (até 2 MB)
+                        <input type="file" id="form-arquivo" accept="image/*">
+                    </label>
+                    <label>ou cole um link / caminho
+                        <input name="imagem" placeholder="https://... ou img/herois/nome.png">
+                    </label>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Atributos (0 a 100)</legend>
+            <div class="atributos-form" id="atributos-form"></div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Habilidades</legend>
+            <div class="lista-dinamica" id="lista-habilidades"></div>
+            <button class="btn btn-secundario" type="button" id="add-habilidade">＋ Habilidade</button>
+        </fieldset>
+
+        <fieldset>
+            <legend>Fraquezas</legend>
+            <div class="lista-dinamica" id="lista-fraquezas"></div>
+            <button class="btn btn-secundario" type="button" id="add-fraqueza">＋ Fraqueza</button>
+        </fieldset>
+
+        <p class="form-erro" id="form-erro" role="alert" hidden></p>
+
+        <div class="form-acoes">
+            <button class="btn btn-secundario" type="button" data-fechar>Cancelar</button>
+            <button class="btn btn-primario" type="submit">Salvar herói</button>
+        </div>
+    </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/api.js"></script>
+<script src="js/radar.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

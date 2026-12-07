@@ -1,0 +1,19 @@
+# Blueprint do Render (plano gratuito). Em render.com: New > Blueprint > selecione este repositório.
+services:
+  - type: web
+    name: banco-ben10
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/herois/status
+    envVars:
+      - key: H2_CONSOLE
+        value: "false"
+      # Para usar PostgreSQL gratuito (Neon/Supabase), descomente e preencha no painel do Render:
+      # - key: SPRING_PROFILES_ACTIVE
+      #   value: prod
+      # - key: DB_URL
+      #   sync: false
+      # - key: DB_USER
+      #   sync: false
+      # - key: DB_PASSWORD
+      #   sync: false

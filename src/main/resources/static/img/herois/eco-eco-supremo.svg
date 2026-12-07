@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Eco Eco Supremo">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#2d8cff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#05080a"/>
+    </radialGradient>
+    <pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <rect width="14" height="28" fill="#ffffff" fill-opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <rect width="400" height="400" fill="url(#p)"/>
+  <circle cx="200" cy="200" r="118" fill="#141716" stroke="#3a3d3b" stroke-width="16"/>
+  <circle cx="200" cy="200" r="98" fill="#0a0c0b"/>
+  <path d="M200 125 L218 182 L275 200 L218 218 L200 275 L182 218 L125 200 L182 182 Z" fill="#00e0a4"/>
+  <circle cx="200" cy="200" r="118" fill="none" stroke="#2d8cff" stroke-width="3" stroke-opacity=".9"/>
+  <text x="200" y="365" text-anchor="middle" font-family="Orbitron, Arial Black, sans-serif" font-weight="900" font-size="64" fill="#ffffff" fill-opacity=".92" letter-spacing="4">EE</text>
+</svg>

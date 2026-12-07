@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "nome": "Chama",
+    "serie": "CLASSICO",
+    "especie": "Pyronite",
+    "planeta": "Pyros",
+    "primeiraAparicao": "T1E1 - E Então Eram 10",
+    "cor": "#ff6a00",
+    "imagem": "img/herois/chama.svg",
+    "descricao": "Um alienígena feito de magma e rochas incandescentes. Foi a primeira transformação do Ben com o Omnitrix e é um dos seus favoritos para combates diretos.",
+    "atributos": { "forca": 55, "velocidade": 50, "resistencia": 70, "inteligencia": 40, "agilidade": 55, "energia": 90 },
+    "habilidades": [
+      { "nome": "Pirocinese", "descricao": "Cria, controla e lança bolas e jatos de fogo." },
+      { "nome": "Imunidade ao calor", "descricao": "Suporta temperaturas extremas e até lava." },
+      { "nome": "Voo com chamas", "descricao": "Usa jatos de fogo nos pés ou plataformas flamejantes para voar." }
+    ],
+    "fraquezas": ["Água e espuma apagam suas chamas", "Temperaturas muito baixas o enfraquecem"]
+  },
+  {
+    "id": 2,
+    "nome": "Quatro Braços",
+    "serie": "CLASSICO",
+    "especie": "Tetramand",
+    "planeta": "Khoros",
+    "primeiraAparicao": "T1E1 - E Então Eram 10",
+    "cor": "#d9262c",
+    "imagem": "img/herois/quatro-bracos.svg",
+    "descricao": "Um gigante vermelho com quatro braços e força descomunal. É a escolha do Ben quando o problema precisa ser resolvido na base da força bruta.",
+    "atributos": { "forca": 95, "velocidade": 35, "resistencia": 85, "inteligencia": 30, "agilidade": 40, "energia": 20 },
+    "habilidades": [
+      { "nome": "Superforça", "descricao": "Levanta caminhões e derruba inimigos enormes." },
+      { "nome": "Palmas sônicas", "descricao": "Bate as quatro mãos e gera ondas de choque." },
+      { "nome": "Supersalto", "descricao": "Pernas poderosas permitem saltos muito altos." }
+    ],
+    "fraquezas": ["Lento e grande, é um alvo fácil", "Pouca agilidade em espaços apertados"]
+  },
+  {
+    "id": 3,
+    "nome": "XLR8",
+    "serie": "CLASSICO",
+    "especie": "Kineceleran",
+    "planeta": "Kinet",
+    "primeiraAparicao": "T1E2 - Washington, D.C.",
+    "cor": "#1e7bd8",
+    "imagem": "img/herois/xlr8.svg",
+    "descricao": "Um alienígena parecido com um velociraptor, com viseira e rodas nos pés. É o mais rápido do Omnitrix clássico, ultrapassando 800 km/h.",
+    "atributos": { "forca": 35, "velocidade": 100, "resistencia": 40, "inteligencia": 45, "agilidade": 90, "energia": 25 },
+    "habilidades": [
+      { "nome": "Supervelocidade", "descricao": "Corre a mais de 800 km/h, inclusive sobre a água." },
+      { "nome": "Reflexos aprimorados", "descricao": "Reage e desvia de ataques quase instantaneamente." },
+      { "nome": "Tornados", "descricao": "Correndo em círculos cria redemoinhos de vento." }
+    ],
+    "fraquezas": ["Precisa de atrito: superfícies escorregadias o derrubam", "Pouca resistência física"]
+  },
+  {
+    "id": 4,
+    "nome": "Massa Cinzenta",
+    "serie": "CLASSICO",
+    "especie": "Galvan",
+    "planeta": "Galvan Prime",
+    "primeiraAparicao": "T1E1 - E Então Eram 10",
+    "cor": "#7d8c84",
+    "imagem": "img/herois/massa-cinzenta.svg",
+    "descricao": "Pequenino como um sapo, mas um dos seres mais inteligentes do universo. Sua espécie, os Galvan, criou o próprio Omnitrix.",
+    "atributos": { "forca": 5, "velocidade": 30, "resistencia": 15, "inteligencia": 100, "agilidade": 70, "energia": 10 },
+    "habilidades": [
+      { "nome": "Superinteligência", "descricao": "Resolve cálculos e entende tecnologias alienígenas em segundos." },
+      { "nome": "Tamanho minúsculo", "descricao": "Entra em máquinas e lugares apertados." },
+      { "nome": "Pele escorregadia", "descricao": "Escapa de agarrões com facilidade." }
+    ],
+    "fraquezas": ["Fisicamente muito frágil", "Pode ser esmagado ou capturado facilmente"]
+  },
+  {
+    "id": 5,
+    "nome": "Diamante",
+    "serie": "CLASSICO",
+    "especie": "Petrosapien",
+    "planeta": "Petropia",
+    "primeiraAparicao": "T1E1 - E Então Eram 10",
+    "cor": "#2fd1a2",
+    "imagem": "img/herois/diamante.svg",
+    "descricao": "Um alienígena de cristal verde praticamente indestrutível, capaz de moldar o próprio corpo em lâminas e projéteis.",
+    "atributos": { "forca": 75, "velocidade": 35, "resistencia": 95, "inteligencia": 45, "agilidade": 40, "energia": 60 },
+    "habilidades": [
+      { "nome": "Manipulação de cristais", "descricao": "Cria muros, lâminas e projéteis de cristal." },
+      { "nome": "Corpo quase indestrutível", "descricao": "Resiste a impactos e reflete raios laser." },
+      { "nome": "Regeneração", "descricao": "Recupera partes do corpo de cristal quebradas." }
+    ],
+    "fraquezas": ["Frequências sonoras específicas podem rachá-lo", "Ataques muito concentrados podem estilhaçar o cristal"]
+  },
+  {
+    "id": 6,
+    "nome": "Humungossauro Supremo",
+    "serie": "ULTIMATE",
+    "especie": "Vaxasauriano (forma Suprema)",
+    "planeta": "Terradino",
+    "primeiraAparicao": "T1E1 - Fama",
+    "cor": "#3b6fd1",
+    "imagem": "img/herois/humungossauro-supremo.svg",
+    "descricao": "Evolução do Humungossauro com casco azul blindado, espinhos e mãos que viram canhões de mísseis.",
+    "atributos": { "forca": 100, "velocidade": 35, "resistencia": 95, "inteligencia": 35, "agilidade": 30, "energia": 60 },
+    "habilidades": [
+      { "nome": "Canhões de mísseis", "descricao": "Transforma os dedos em lançadores de mísseis de osso." },
+      { "nome": "Superforça extrema", "descricao": "Mais forte que a forma original." },
+      { "nome": "Armadura de espinhos", "descricao": "Casco resistente e cheio de espinhos." }
+    ],
+    "fraquezas": ["Muito grande e pesado", "Pouca agilidade"]
+  },
+  {
+    "id": 7,
+    "nome": "Fogo Fátuo Supremo",
+    "serie": "ULTIMATE",
+    "especie": "Methanosiano (forma Suprema)",
+    "planeta": "Methanos",
+    "primeiraAparicao": "T1E1 - Fama",
+    "cor": "#4a9a2a",
+    "imagem": "img/herois/fogo-fatuo-supremo.svg",
+    "descricao": "Versão Suprema do Fogo Fátuo, com chamas azuis muito mais quentes e o corpo cheio de sementes explosivas.",
+    "atributos": { "forca": 70, "velocidade": 40, "resistencia": 85, "inteligencia": 45, "agilidade": 45, "energia": 95 },
+    "habilidades": [
+      { "nome": "Fogo azul", "descricao": "Chamas azuis muito mais quentes que as normais." },
+      { "nome": "Sementes explosivas", "descricao": "Lança sementes que explodem ao contato." },
+      { "nome": "Regeneração vegetal", "descricao": "Regenera partes do corpo rapidamente." }
+    ],
+    "fraquezas": ["Ataques de gelo extremo", "Herbicidas e plantas tóxicas"]
+  },
+  {
+    "id": 8,
+    "nome": "Eco Eco Supremo",
+    "serie": "ULTIMATE",
+    "especie": "Sonorosiano (forma Suprema)",
+    "planeta": "Sonorosia",
+    "primeiraAparicao": "T1E1 - Fama",
+    "cor": "#2d8cff",
+    "imagem": "img/herois/eco-eco-supremo.svg",
+    "descricao": "O Eco Eco evoluído usa discos sônicos que flutuam e disparam ondas de som devastadoras de várias direções.",
+    "atributos": { "forca": 40, "velocidade": 60, "resistencia": 55, "inteligencia": 60, "agilidade": 70, "energia": 90 },
+    "habilidades": [
+      { "nome": "Discos sônicos", "descricao": "Lança discos que amplificam e disparam ondas sonoras." },
+      { "nome": "Voo", "descricao": "Voa com propulsão sonora." },
+      { "nome": "Barreira de som", "descricao": "Cria escudos de ondas sonoras." }
+    ],
+    "fraquezas": ["Ambientes sem som ou à prova de som", "Discos podem ser destruídos ou desviados"]
+  },
+  {
+    "id": 9,
+    "nome": "Gélido Supremo",
+    "serie": "ULTIMATE",
+    "especie": "Necrofriggiano (forma Suprema)",
+    "planeta": "Kylmyys",
+    "primeiraAparicao": "T1E7 - Ondas de Choque",
+    "cor": "#3fc7ff",
+    "imagem": "img/herois/gelido-supremo.svg",
+    "descricao": "Forma Suprema do Gélido: em vez de gelo, solta um 'fogo frio' verde que congela e queima ao mesmo tempo.",
+    "atributos": { "forca": 55, "velocidade": 70, "resistencia": 70, "inteligencia": 55, "agilidade": 75, "energia": 90 },
+    "habilidades": [
+      { "nome": "Fogo frio", "descricao": "Chamas verdes que congelam tudo o que tocam." },
+      { "nome": "Intangibilidade", "descricao": "Atravessa paredes e objetos." },
+      { "nome": "Invisibilidade e voo", "descricao": "Fica invisível e voa com suas asas." }
+    ],
+    "fraquezas": ["Calor intenso", "Fica com muita fome após usar seus poderes"]
+  },
+  {
+    "id": 10,
+    "nome": "Aranhamacaco Supremo",
+    "serie": "ULTIMATE",
+    "especie": "Arachnichimp (forma Suprema)",
+    "planeta": "Aranhascimmia",
+    "primeiraAparicao": "T1E4 - Duelo de Mentes",
+    "cor": "#1f4fa8",
+    "imagem": "img/herois/aranhamacaco-supremo.svg",
+    "descricao": "Um gigante com corpo de tarântula azul e quatro braços, muito maior e mais forte que o Aranhamacaco original.",
+    "atributos": { "forca": 80, "velocidade": 60, "resistencia": 75, "inteligencia": 40, "agilidade": 85, "energia": 40 },
+    "habilidades": [
+      { "nome": "Teias superfortes", "descricao": "Dispara teias pela boca capazes de prender gigantes." },
+      { "nome": "Escalar paredes", "descricao": "Anda em paredes e tetos com facilidade." },
+      { "nome": "Força de aracnídeo gigante", "descricao": "Seis membros fortes para agarrar e golpear." }
+    ],
+    "fraquezas": ["Teias podem ser queimadas", "Tamanho grande dificulta esconder-se"]
+  }
+]

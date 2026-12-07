@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Chama">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#ff6a00" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#05080a"/>
+    </radialGradient>
+    <pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <rect width="14" height="28" fill="#ffffff" fill-opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <rect width="400" height="400" fill="url(#p)"/>
+  <circle cx="200" cy="200" r="118" fill="#141716" stroke="#2c302e" stroke-width="16"/>
+  <circle cx="200" cy="200" r="98" fill="#0a0c0b"/>
+  <path d="M150 130 H250 L215 200 L250 270 H150 L185 200 Z" fill="#5fd62a"/>
+  <circle cx="200" cy="200" r="118" fill="none" stroke="#ff6a00" stroke-width="3" stroke-opacity=".9"/>
+  <text x="200" y="365" text-anchor="middle" font-family="Orbitron, Arial Black, sans-serif" font-weight="900" font-size="64" fill="#ffffff" fill-opacity=".92" letter-spacing="4">CH</text>
+</svg>

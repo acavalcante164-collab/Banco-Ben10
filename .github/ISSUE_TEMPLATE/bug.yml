@@ -1,0 +1,20 @@
+name: 🐛 Bug
+description: Algo não está funcionando
+labels: ["bug"]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: 1. Abri a página... 2. Cliquei em...
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo / navegador / tamanho de tela
+      placeholder: Ex.: Celular Android, Chrome, 390px

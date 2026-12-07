@@ -1,0 +1,54 @@
+name: 👽 Novo herói (pesquisa)
+description: Registre um alienígena pesquisado para adicionar ao banco
+title: "[Herói] "
+labels: ["novo-heroi", "conteudo"]
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: Nome do herói
+      placeholder: Ex.: Bala de Canhão
+    validations:
+      required: true
+  - type: dropdown
+    id: serie
+    attributes:
+      label: Versão
+      options:
+        - Ben 10 Clássico
+        - Ben 10 Ultimate Alien
+    validations:
+      required: true
+  - type: input
+    id: especie
+    attributes:
+      label: Espécie / Planeta
+      placeholder: Ex.: Arburiano / Arburia
+  - type: textarea
+    id: habilidades
+    attributes:
+      label: Habilidades
+      placeholder: |
+        - Rolar como uma bola blindada
+        - Casco quase indestrutível
+    validations:
+      required: true
+  - type: textarea
+    id: fraquezas
+    attributes:
+      label: Fraquezas
+  - type: textarea
+    id: atributos
+    attributes:
+      label: Atributos (0 a 100)
+      value: |
+        Força:
+        Velocidade:
+        Resistência:
+        Inteligência:
+        Agilidade:
+        Energia:
+  - type: input
+    id: imagem
+    attributes:
+      label: Link da imagem / fonte da pesquisa
