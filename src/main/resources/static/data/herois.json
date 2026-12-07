@@ -79,7 +79,7 @@
     "planeta": "Petropia",
     "primeiraAparicao": "T1E1 - E Então Eram 10",
     "cor": "#2fd1a2",
-    "imagem": "img/herois/diamante.webp",
+    "imagem": "img/herois/diamante.jpg",
     "descricao": "Um alienígena de cristal verde praticamente indestrutível, capaz de moldar o próprio corpo em lâminas e projéteis.",
     "atributos": { "forca": 75, "velocidade": 35, "resistencia": 95, "inteligencia": 45, "agilidade": 40, "energia": 60 },
     "habilidades": [
