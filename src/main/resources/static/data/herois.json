@@ -61,7 +61,7 @@
     "planeta": "Galvan Prime",
     "primeiraAparicao": "T1E1 - E Então Eram 10",
     "cor": "#7d8c84",
-    "imagem": "img/herois/massa-cinzenta.svg",
+    "imagem": "img/herois/massa-cinzenta.jpg",
     "descricao": "Pequenino como um sapo, mas um dos seres mais inteligentes do universo. Sua espécie, os Galvan, criou o próprio Omnitrix.",
     "atributos": { "forca": 5, "velocidade": 30, "resistencia": 15, "inteligencia": 100, "agilidade": 70, "energia": 10 },
     "habilidades": [
